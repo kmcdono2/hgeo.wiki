@@ -2,12 +2,12 @@
 [Annotation Interface](http://geoviz.taalmonsters.nl/)
 GeoViz repo is [over here](https://github.com/Taalmonsters/GeoViz)
 
-##GOAL
+## GOAL
 To annotate 100 randomly-selected Encyclopédie articles (“extracts” per the GeoViz interface). This subset will operate as a gold standard against which we test a geoparser’s results. 
 
 Annotating means 1) verifying any geoparser automated results (e.g. links to Geonames); 2) adding new links to DBpedia and Geonames; 3) adding details about location type, relation to other places, if the name is actually part of a person’s name, and any other important remarks.
 
-##Getting Started
+## Getting Started
 
 1.	You can select only this subset in the interface by clicking on the “true” facet for the “Metadata – gold standard” filter on the left-hand side of the page.
 
@@ -27,7 +27,7 @@ iv.	For people, only select place name as part of name (for “roi de France” 
 
 5.	Once you have selected a place name, the “id” field should be populated. If it is not, your annotations will not be saved. Reselect until this field is populated.
 
-##Making Annotations
+## Making Annotations
 
 When you select a place name that has not already been annotated (by you or by the geoparser), you will need to review Geonames matches, DBpedia matches, and edit the additional fields. I’ll review methods for each of these in turn.
 
@@ -82,6 +82,6 @@ You’re done! Save your annotations by clicking on the green “Save” button 
 Move on to the next place name in that article.
 
 
-##Options
+## Options
 * Make the Metadata window full screen by clicking the blue “Show fullscreen” button under the purple permalink button.
 
