@@ -1,6 +1,8 @@
 # GeoViz Annotation Guide
-[Annotation Interface](http://geoviz.taalmonsters.nl/)
+[Annotation Interface](http://geoviz.taalmonsters.nl/)  
 GeoViz repo is [over here](https://github.com/Taalmonsters/GeoViz)
+
+_This version of our annotation methodology corresponds to the gold standard exercise performed for our [2017 paper "Mapping the Encyclopédie"](https://dl.acm.org/citation.cfm?id=3149861)_
 
 ## GOAL
 To annotate 100 randomly-selected Encyclopédie articles (“extracts” per the GeoViz interface). This subset will operate as a gold standard against which we test a geoparser’s results. 
@@ -11,17 +13,17 @@ Annotating means 1) verifying any geoparser automated results (e.g. links to Geo
 
 1.	You can select only this subset in the interface by clicking on the “true” facet for the “Metadata – gold standard” filter on the left-hand side of the page.
 
-2.	Click on the first headword (e.g. article title) – “Azmer.” You should now see this:
+2.	Click on the first headword (e.g. article title) – “Azmer.”
  
 
 3.	In the “Metadata” box, you will see a map field, a field that contains the full text of this article from the Encyclopédie, and a number of fields below these that contain place-name metadata. Some of these fields auto-populate once you select a place name in the full-text field. Some you must edit by hand. 
 
 4.	To select a place name, you cannot simply double click it. You much select it by scrolling across the characters to highlight the word (or words) that make up the place name. If, however, a place name has saved annotations, you can just single click on the word to review the metadata. Below, you can tell that the words highlighted in green have already been annotated.
-a.	Notes on place name selection: 
-i.	No articles
-ii.	Yes adjectives – modify as needed in “name” field to find matches
-iii.	Yes physical features (named rivers, mountains)
-iv.	For people, only select place name as part of name (for “roi de France” only select France). Then indicate in the “person” field that this is connected to a person.
+#### Notes on place name selection: 
+* Yes to articles (le, la, les) that are part of place names, no to those that are not
+* Yes to adjectives – modify as needed in “name” field to find matches
+* Yes to physical features (named rivers, mountains)
+* For people, only select place name as part of name (for “roi de France” only select France). Then indicate in the “person” field that this is connected to a person.
 
 	 
 
